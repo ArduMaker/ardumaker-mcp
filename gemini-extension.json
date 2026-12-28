@@ -1,0 +1,11 @@
+{
+  "name": "ardumaker",
+  "version": "1.0.0",
+  "description": "VPS with root that AI agents can run: deploys, Docker, n8n, databases, domains, SSL.",
+  "mcpServers": {
+    "ardumaker": {
+      "httpUrl": "https://mcp.ardumaker.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

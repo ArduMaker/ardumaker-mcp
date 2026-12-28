@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ardumaker/mcp",
+  "title": "ArduMaker",
+  "description": "VPS with root that AI agents can run: deploys, Docker, n8n, databases, domains, SSL.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ardumaker.com/mcp/",
+  "repository": {
+    "url": "https://github.com/ArduMaker/ardumaker-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://ardumaker.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ardumaker.com/mcp"
+    }
+  ]
+}

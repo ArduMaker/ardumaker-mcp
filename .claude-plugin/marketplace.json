@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ardumaker",
+  "description": "ArduMaker plugins for Claude",
+  "owner": {
+    "name": "ArduMaker",
+    "email": "developer@ardumaker.com"
+  },
+  "plugins": [
+    {
+      "name": "ardumaker",
+      "displayName": "ArduMaker",
+      "description": "Run your infrastructure and your projects from an AI agent: create and operate VPS with root, deploy GitHub repos to a domain with SSL, install apps (PostgreSQL, MySQL, Redis, n8n, Docker, WordPress), manage DNS and email, and plan work in projects, stages and tasks.",
+      "version": "1.0.0",
+      "author": {
+        "name": "ArduMaker",
+        "url": "https://ardumaker.com",
+        "email": "developer@ardumaker.com"
+      },
+      "source": "./",
+      "category": "development",
+      "homepage": "https://github.com/ArduMaker/ardumaker-mcp"
+    }
+  ]
+}

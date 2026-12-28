@@ -1,0 +1,32 @@
+{
+  "name": "ardumaker",
+  "displayName": "ArduMaker",
+  "version": "1.0.0",
+  "description": "Run your infrastructure and your projects from an AI agent: create and operate VPS with root, deploy GitHub repos to a domain with SSL, install apps (PostgreSQL, MySQL, Redis, n8n, Docker, WordPress), manage DNS and email, and plan work in projects, stages and tasks.",
+  "author": {
+    "name": "ArduMaker",
+    "url": "https://ardumaker.com",
+    "email": "developer@ardumaker.com"
+  },
+  "homepage": "https://ardumaker.com/mcp/",
+  "repository": "https://github.com/ArduMaker/ardumaker-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://ardumaker.com/privacidad/",
+  "keywords": [
+    "ardumaker",
+    "vps",
+    "hosting",
+    "deploy",
+    "devops",
+    "docker",
+    "n8n",
+    "wordpress",
+    "dns",
+    "email",
+    "databases",
+    "project-management",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

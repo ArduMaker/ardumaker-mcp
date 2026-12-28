@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ardumaker": {
+      "type": "http",
+      "url": "https://mcp.ardumaker.com/mcp"
+    }
+  }
+}
