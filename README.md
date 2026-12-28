@@ -10,7 +10,7 @@ and plan work in projects, stages and tasks, always on behalf of the person who 
 within the scope that person granted.
 
 - **Server:** `https://mcp.ardumaker.com/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
-- **Tools:** 333, listed in [docs/tools.md](docs/tools.md) and live at
+- **Tools:** 334, listed in [docs/tools.md](docs/tools.md) and live at
   <https://mcp.ardumaker.com/tools.json>
 - **Docs:** <https://ardumaker.com/mcp/docs/>
 
@@ -97,8 +97,9 @@ code --add-mcp '{"name":"ardumaker","type":"http","url":"https://mcp.ardumaker.c
 
 ### Any other MCP client
 
-Point it at `https://mcp.ardumaker.com/mcp`. The server supports dynamic client registration, so
-no client id or API key has to be configured by hand.
+Point it at `https://mcp.ardumaker.com/mcp`. A client identifies itself with a Client ID
+Metadata Document or with dynamic client registration, so no client id or API key has to be
+configured by hand.
 
 ### Only the skills
 
@@ -111,11 +112,16 @@ npx skills add ArduMaker/ardumaker-mcp
 ## Smaller endpoints
 
 The full server has many tools. If your client limits how many it can load, or you only need one
-area, connect to a narrower endpoint instead. The sign-in is the same.
+area, connect to a narrower endpoint instead. The sign-in is the same. `/mcp/core` is the one to
+start with.
+
+Every endpoint has `search_tools`, which finds a tool by what it does across the whole catalogue
+and says which endpoints serve it.
 
 | Endpoint | What it serves |
 |---|---|
 | `https://mcp.ardumaker.com/mcp` | Everything |
+| `https://mcp.ardumaker.com/mcp/core` | The essentials in about forty tools: servers, apps, domains, deploys, logs, projects and tasks. Nothing here buys a server or runs free-form shell or SQL |
 | `https://mcp.ardumaker.com/mcp/vps` | VPS, apps, domains and nginx, databases, deploys, tunnels, logs |
 | `https://mcp.ardumaker.com/mcp/projects` | Projects, stages, tasks, checklists, calendar, meetings |
 | `https://mcp.ardumaker.com/mcp/infra` | Email, domains and DNS, blogs, API keys, WhatsApp sandbox |

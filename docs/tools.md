@@ -1,6 +1,6 @@
 # ArduMaker MCP tools
 
-333 tools in 43 groups, served at `https://mcp.ardumaker.com/mcp`.
+334 tools in 43 groups, served at `https://mcp.ardumaker.com/mcp`.
 
 This file is generated from the server's catalog. The live, always-current version is
 <https://mcp.ardumaker.com/tools.json>.
@@ -14,6 +14,7 @@ Narrower endpoints serve subsets, with the same sign-in:
 | `https://mcp.ardumaker.com/mcp/projects` | Projects, stages, tasks, checklists, comments, attachments, folders, calendar, meetings, linked infrastructure, trash and bug reports. |
 | `https://mcp.ardumaker.com/mcp/infra` | Email, domains and DNS, blogs, company billing status, RouterIA and SearchAPI keys, and the WhatsApp sandbox. |
 | `https://mcp.ardumaker.com/mcp/wordpress` | WordPress sites: content, Elementor, WooCommerce, plugins, users, files, wp-cli, database, backups, staging and browser checks. |
+| `https://mcp.ardumaker.com/mcp/core` | The essentials in about forty tools: see your servers, apps, domains and projects, deploy and install apps, read logs, and manage tasks. Nothing here buys a server or runs free-form shell or SQL. |
 
 ## Groups
 
@@ -44,7 +45,7 @@ Narrower endpoints serve subsets, with the same sign-in:
 - [Flows](#flows) (4)
 - [Folders](#folders) (4)
 - [GitHub](#github) (6)
-- [Health](#health) (3)
+- [Health](#health) (4)
 - [Logs](#logs) (1)
 - [Meetings](#meetings) (5)
 - [Members](#members) (1)
@@ -424,6 +425,7 @@ Narrower endpoints serve subsets, with the same sign-in:
 | `get_initial_context` | read | Everything you need to know about YOURSELF before doing anything else: which human authorized this session, what scope they granted (read-only or not, all projects or a selection, all VPS or a selection), the companie… |
 | `get_operation` | read | Whether something long-running has finished, for ANY of them: creating a VPS, cloning a repo, activating a domain with SSL, installing a tunnel role. |
 | `ping` | read | Smoke-test tool, no authentication required — confirms the MCP server is alive. |
+| `search_tools` | read | Finds tools of this server by what they do, across ALL its endpoints, without loading the whole catalogue. |
 
 ## Logs
 

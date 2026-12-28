@@ -24,6 +24,14 @@ calendar). Everything you do is real and is audited under the person who authori
 Never guess an id. To find one stage or task in a project, use `search_project` instead of
 listing everything.
 
+## When the tool you need is not in your list
+
+The server has several endpoints, and the one you are connected to may serve only part of the
+catalogue. Call `search_tools` with a few words about what you want to do. Each result says
+whether this endpoint serves the tool (`here`) and which `endpoints` do. If `here` is false you
+cannot call it from this session: tell the user which endpoint to connect to. The sign-in is the
+same; only the URL changes.
+
 ## Lists are pages, not the whole set
 
 - Read the counts the tool returns (`total`, `etapas_total`, `tareas_total`). Never count the

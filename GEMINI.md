@@ -5,6 +5,7 @@ DNS, email, and the Projects app, on behalf of the signed-in user.
 
 - Call `get_initial_context` first in every session: it gives the scope you were granted and the
   ids of the companies, projects and VPS you can see.
+- If the tool you need is not in your list, call `search_tools`: it says which endpoint serves it.
 - Never guess an id: list first. Lists are pages: read `total` and `hay_mas`, and keep calling
   with `offset=siguiente_offset` until `hay_mas` is false.
 - A failed call returns `what_happened` and `what_to_do`. Follow `what_to_do`; do not repeat a
