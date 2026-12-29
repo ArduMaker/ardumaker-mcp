@@ -161,6 +161,7 @@ they run on. Agents are told to confirm those with you first.
 | `server.json` | Official MCP Registry manifest (`com.ardumaker/mcp`) |
 | `skills/` | Agent Skills |
 | `docs/tools.md` | Tool reference, generated from the server's catalog |
+| `docs/publishing.md` | How this server is published to the MCP Registry |
 
 This repository holds no server code: the server is hosted by ArduMaker.
 

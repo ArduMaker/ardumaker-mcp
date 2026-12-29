@@ -22,6 +22,10 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.ardumaker.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ardumaker.com/mcp/core"
     }
   ]
 }
