@@ -72,5 +72,7 @@ jobs:
           fi
           ./mcp-publisher login dns --domain "${DOMAIN}"
 
+      # --skip-existing: running this again for a version that is already published is not an
+      # error. Changed content still needs a new version.
       - name: Publish server.json
-        run: ./mcp-publisher publish
+        run: ./mcp-publisher publish --skip-existing
