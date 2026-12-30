@@ -101,6 +101,22 @@ Point it at `https://mcp.ardumaker.com/mcp`. A client identifies itself with a C
 Metadata Document or with dynamic client registration, so no client id or API key has to be
 configured by hand.
 
+### Without a browser (CI, scripts, the API)
+
+Create a personal API key in your ArduMaker account and send it as the bearer token. There is no
+sign-in step: the key carries the scope you gave it.
+
+```bash
+claude mcp add --transport http ardumaker https://mcp.ardumaker.com/mcp/core --header "Authorization: Bearer $ARDUMAKER_API_KEY"
+```
+
+Any client that lets you set a header works the same way: point it at the endpoint and add
+`Authorization: Bearer amk_...`.
+
+Give the key only what the job needs. A key can be read-only, limited to some companies, projects
+or VPS, limited to some sections of the account, and restricted to a list of IP addresses. A key
+can never be used to create, list or revoke API keys.
+
 ### Only the skills
 
 The skills follow the open Agent Skills format and work in any agent that supports it:
